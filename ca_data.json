@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-03",
-  "updated_time": "00:53 UTC",
-  "count": 19,
+  "updated": "2026-12-04",
+  "updated_time": "03:27 UTC",
+  "count": 16,
   "articles": [
     {
-      "cat": "nat",
-      "badge": "National",
-      "tc": "tgn",
-      "date": "Dec 03, 2026",
-      "title": "Bengaluru has 80,200 swanky ‘ghost homes’ priced at ₹2 crore and above",
-      "sum": "A surge in luxury launches, declining affordability and sluggish demand leave thousands of homes unsold",
-      "link": "https://www.thehindu.com/news/national/karnataka/bengaluru-has-80200-swanky-ghost-homes-priced-at-1-crore-and-above/article71770505.ece",
+      "cat": "def",
+      "badge": "Defence",
+      "tc": "tgd",
+      "date": "Dec 04, 2026",
+      "title": "Indian ship captain, crew win ‘exceptional bravery’ awards for Red Sea rescue",
+      "sum": "Captain Brijesh Nambiar and the crew of the Indian Navy ship INS Visakhapatnam have been conferred a Letter of Commendation for their support to the oil tanker when in distress",
+      "link": "https://www.thehindu.com/news/national/indian-ship-captain-crew-win-exceptional-bravery-awards-for-red-sea-rescue/article68392826.ece",
       "source": "The Hindu",
       "exam": "Source: The Hindu · Auto-updated",
       "id": 1000
@@ -19,34 +19,34 @@
       "cat": "nat",
       "badge": "National",
       "tc": "tgn",
-      "date": "Dec 03, 2026",
-      "title": "When Warren Buffett visited Bengaluru and promised to return at 100",
-      "sum": "Buffett, during his trip to Bengaluru when he was 80, said that he would return to India in 2030 when he turned 100, recalled former Minister Murugesh Nirani",
-      "link": "https://www.thehindu.com/news/national/karnataka/when-warren-buffett-visited-bengaluru-and-promised-to-return-at-100/article71769779.ece",
+      "date": "Dec 04, 2026",
+      "title": "Delimitation Bill Parliament session: Key developments on Day 4",
+      "sum": "The Delimitation Bill cleared the Rajya Sabha with 177 votes in favour and 65 against, paving the way for 33% women’s reservation in Parliament. Follow key developments of the day here.",
+      "link": "https://www.thehindu.com/news/national/delimitation-bill-parliament-session-day-4-key-developments-congress-bjp-ncp-dmk-sp-ysrcp-tdp-aiadmk-brs/article71773448.ece",
       "source": "The Hindu",
       "exam": "Source: The Hindu · Auto-updated",
       "id": 1001
     },
     {
-      "cat": "env",
-      "badge": "Environment",
-      "tc": "tgev",
-      "date": "Dec 03, 2026",
-      "title": "Four tigers, including two cubs, found dead in Maharashtra’s wildlife sanctuary",
-      "sum": "Based on preliminary observations, it is suspected that the big cat and the cubs may have died of poisoning",
-      "link": "https://www.thehindu.com/news/national/maharashtra/four-tigers-including-two-cubs-found-dead-in-maharashtras-wildlife-sanctuary/article71770980.ece",
+      "cat": "def",
+      "badge": "Defence",
+      "tc": "tgd",
+      "date": "Dec 04, 2026",
+      "title": "New political era begins with passage of Delimitation Bills: PM Modi",
+      "sum": "PM thanks parties and MPs “who placed national interest above party interests”; slams the Congress, Samajwadi Party, AAP, accusing them of opposing women’s empowerment",
+      "link": "https://www.thehindu.com/news/national/pm-narendra-modi-on-womens-quota-implementation-delimitation-bills-on-december-3-2026/article71773527.ece",
       "source": "The Hindu",
       "exam": "Source: The Hindu · Auto-updated",
       "id": 1002
     },
     {
-      "cat": "nat",
-      "badge": "National",
-      "tc": "tgn",
-      "date": "Dec 03, 2026",
-      "title": "Delimitation Bills: Women BJP leaders celebrate in Kolkata",
-      "sum": "State BJP leaders welcome the Bill, thanking Prime Minister Narendra Modi and questioning the Opposition",
-      "link": "https://www.thehindu.com/news/national/west-bengal/delimitation-bills-women-bjp-leaders-celebrate-in-kolkata/article71769483.ece",
+      "cat": "sci",
+      "badge": "Science & Tech",
+      "tc": "tgs",
+      "date": "Dec 04, 2026",
+      "title": "Assam panel recommends shoot-at-sight orders along Bangladesh border to check infiltration",
+      "sum": "The committee, headed by Assam Accord Implementation Minister Atul Bora, says the land and riverine borders with Bangladesh should be sealed with physical and technological barriers like the India-Pakistan border",
+      "link": "https://www.thehindu.com/news/national/assam/assam-panel-recommends-shoot-at-sight-orders-along-bangladesh-border-to-check-infiltration/article71773536.ece",
       "source": "The Hindu",
       "exam": "Source: The Hindu · Auto-updated",
       "id": 1003
@@ -55,24 +55,24 @@
       "cat": "nat",
       "badge": "National",
       "tc": "tgn",
-      "date": "Dec 03, 2026",
-      "title": "Farmers set up protest camp outside Haryana CM’s office, seek higher sugarcane price",
-      "sum": "All-India Kisan Sabha national vice-president Inderjit Singh told The Hindu that an agreement had been reached between the farmers and the district administration to arrange a meeting with Chief Minister Nayab Saini on December 7, after his return from a visit abroad",
-      "link": "https://www.thehindu.com/news/national/haryana//article71770181.ece",
-      "source": "The Hindu",
-      "exam": "Source: The Hindu · Auto-updated",
+      "date": "Dec 04, 2026",
+      "title": "'Mothers, sisters will take charge': PM Modi hails passage of women's reservation Bills",
+      "sum": "'Mothers, sisters will take charge': PM Modi hails passage of women's reservation Bills",
+      "link": "https://timesofindia.indiatimes.com/india/mothers-sisters-will-take-charge-pm-modi-hails-passage-of-womens-reservation-bills/articleshow/136438459.cms",
+      "source": "Times of India",
+      "exam": "Source: Times of India · Auto-updated",
       "id": 1004
     },
     {
       "cat": "nat",
       "badge": "National",
       "tc": "tgn",
-      "date": "Dec 03, 2026",
-      "title": "Special Parliament session on delimitation: Heated debate in Rajya Sabha as it takes up delimitation Bills",
-      "sum": "The Opposition’s attack against the Bills was spearheaded by members of the Congress, the Samajwadi Party and Left parties",
-      "link": "https://www.thehindu.com/news/national/delimitation-bills-special-session-parliament-rajya-sabha-proceedings-december-2-2026/article71768079.ece",
-      "source": "The Hindu",
-      "exam": "Source: The Hindu · Auto-updated",
+      "date": "Dec 04, 2026",
+      "title": "Rajya Sabha okays bigger Lok Sabha by 73% majority",
+      "sum": "Rajya Sabha passed the three bills with more than a two-thirds majority, clearing the way for expanding the Lok Sabha's strength to 850 seats and implementing 33% women's reservation from the 2029 general election. The Constitution Amendment Bill secured 177 votes in favour again...",
+      "link": "https://timesofindia.indiatimes.com/india/rajya-sabha-okays-bigger-lok-sabha-by-73-majority/articleshow/136436469.cms",
+      "source": "Times of India",
+      "exam": "Source: Times of India · Auto-updated",
       "id": 1005
     },
     {
@@ -80,48 +80,12 @@
       "badge": "National",
       "tc": "tgn",
       "date": "Dec 03, 2026",
-      "title": "Special Parliament session on delimitation highlights: Rajya Sabha adjourned after late-night debate; PM appeals for unanimity on Bills",
-      "sum": "In a clear indication that the Bills will be passed without any hurdles, parties like the NCP, AIADMK, BRS, BJD, and YSRCP also promised to support the legislation",
-      "link": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
-      "source": "The Hindu",
-      "exam": "Source: The Hindu · Auto-updated",
+      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+      "sum": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
+      "link": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC India",
+      "exam": "Source: BBC India · Auto-updated",
       "id": 1006
-    },
-    {
-      "cat": "nat",
-      "badge": "National",
-      "tc": "tgn",
-      "date": "Dec 03, 2026",
-      "title": "Make amends, vote for bills in Rajya Sabha: PM Modi to opposition",
-      "sum": "Make amends, vote for bills in Rajya Sabha: PM Modi to opposition",
-      "link": "https://timesofindia.indiatimes.com/india/make-amends-vote-for-bills-in-rajya-sabha-pm-modi-to-opposition/articleshow/136391235.cms",
-      "source": "Times of India",
-      "exam": "Source: Times of India · Auto-updated",
-      "id": 1007
-    },
-    {
-      "cat": "sci",
-      "badge": "Science & Tech",
-      "tc": "tgs",
-      "date": "Dec 03, 2026",
-      "title": "Missile scientist Jagannath Nayak made DRDO chief",
-      "sum": "Missile scientist Jagannath Nayak made DRDO chief",
-      "link": "https://timesofindia.indiatimes.com/india/missile-scientist-jagannath-nayak-made-drdo-chief/articleshow/136389406.cms",
-      "source": "Times of India",
-      "exam": "Source: Times of India · Auto-updated",
-      "id": 1008
-    },
-    {
-      "cat": "nat",
-      "badge": "National",
-      "tc": "tgn",
-      "date": "Dec 03, 2026",
-      "title": "In gesture of bonhomie, PM Modi greets opposition MPs",
-      "sum": "In gesture of bonhomie, PM Modi greets opposition MPs",
-      "link": "https://timesofindia.indiatimes.com/india/in-gesture-of-bonhomie-pm-modi-greets-opposition-mps/articleshow/136389255.cms",
-      "source": "Times of India",
-      "exam": "Source: Times of India · Auto-updated",
-      "id": 1009
     },
     {
       "cat": "nat",
@@ -133,19 +97,19 @@
       "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
       "source": "BBC India",
       "exam": "Source: BBC India · Auto-updated",
-      "id": 1010
+      "id": 1007
     },
     {
-      "cat": "nat",
-      "badge": "National",
-      "tc": "tgn",
-      "date": "Dec 01, 2026",
-      "title": "Modi government's bills to expand parliament clear first hurdle",
-      "sum": "The bills have been passed in the parliament's lower House and will go to the upper House for approval.",
-      "link": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
+      "cat": "eco",
+      "badge": "Economy",
+      "tc": "tge",
+      "date": "Dec 03, 2026",
+      "title": "One-quarter of players say Tests most important format",
+      "sum": "Only 26% professional cricketers around the world picked Test cricket as the most important format in a new survey by the global players union.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cklyew4z8w31o?at_medium=RSS&at_campaign=rss",
       "source": "BBC India",
       "exam": "Source: BBC India · Auto-updated",
-      "id": 1011
+      "id": 1008
     },
     {
       "cat": "nat",
@@ -157,7 +121,7 @@
       "link": "https://www.bbc.co.uk/news/articles/c6vg2vnz3vg5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC India",
       "exam": "Source: BBC India · Auto-updated",
-      "id": 1012
+      "id": 1009
     },
     {
       "cat": "nat",
@@ -169,7 +133,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cx30g71rev23o?at_medium=RSS&at_campaign=rss",
       "source": "BBC India",
       "exam": "Source: BBC India · Auto-updated",
-      "id": 1013
+      "id": 1010
     },
     {
       "cat": "eco",
@@ -181,7 +145,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cmy0xj41kl50o?at_medium=RSS&at_campaign=rss",
       "source": "BBC India",
       "exam": "Source: BBC India · Auto-updated",
-      "id": 1014
+      "id": 1011
     },
     {
       "cat": "nat",
@@ -193,43 +157,43 @@
       "link": "https://www.bbc.co.uk/news/articles/cqd01epyrz1do?at_medium=RSS&at_campaign=rss",
       "source": "BBC India",
       "exam": "Source: BBC India · Auto-updated",
-      "id": 1015
+      "id": 1012
+    },
+    {
+      "cat": "nat",
+      "badge": "National",
+      "tc": "tgn",
+      "date": "Dec 03, 2026",
+      "title": "Supreme Court could cancel delimitation if gerrymandering proved: Ex-SG Harish Salve",
+      "sum": "Supreme Court could cancel delimitation if gerrymandering proved ExSG Harish Salve",
+      "link": "https://www.indiatoday.in/india/story/delimitation-bills-supreme-court-gerrymandering-harish-salve-3053430-2026-12-03?utm_source=rss",
+      "source": "India Today",
+      "exam": "Source: India Today · Auto-updated",
+      "id": 1013
+    },
+    {
+      "cat": "nat",
+      "badge": "National",
+      "tc": "tgn",
+      "date": "Dec 04, 2026",
+      "title": "Jensen had access to US nuclear secrets under top-level security clearance: Report",
+      "sum": "Jensen had access to US nuclear secrets under toplevel security clearance Report",
+      "link": "https://www.indiatoday.in/world/us-news/story/jensen-huang-us-nuclear-security-clearance-revoked-alice-huang-scrutiny-3053509-2026-12-04?utm_source=rss",
+      "source": "India Today",
+      "exam": "Source: India Today · Auto-updated",
+      "id": 1014
     },
     {
       "cat": "spo",
       "badge": "Sports",
       "tc": "tgsp",
       "date": "Dec 03, 2026",
-      "title": "Gukesh draws Game 7 vs Sindarov, keeps trailing in World Championship",
-      "sum": "Gukesh draws Game vs Sindarov keeps trailing in World Championship",
-      "link": "https://www.indiatoday.in/sports/other-sports/story/gukesh-vs-sindarov-world-chess-championship-game-7-draw-trailing-3052525-2026-12-03?utm_source=rss",
+      "title": "No Bangladesh cricketers in IPL 2027 auction after Mustafizur Rahman controversy",
+      "sum": "No Bangladesh cricketers in IPL auction after Mustafizur Rahman controversy",
+      "link": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-bangladesh-players-omitted-mustafizur-rahman-row-3053348-2026-12-03?utm_source=rss",
       "source": "India Today",
       "exam": "Source: India Today · Auto-updated",
-      "id": 1016
-    },
-    {
-      "cat": "nat",
-      "badge": "National",
-      "tc": "tgn",
-      "date": "Dec 02, 2026",
-      "title": "Mahua Moitra slams RJD's 'present-only' whip after Delimitation Bill cross-voting",
-      "sum": "Mahua Moitra slams RJDs presentonly whip after Delimitation Bill crossvoting",
-      "link": "https://www.indiatoday.in/india/story/mahua-moitra-slams-rjds-present-only-whip-after-delimitation-bill-cross-voting-seeks-action-india-bloc-3052341-2026-12-02?utm_source=rss",
-      "source": "India Today",
-      "exam": "Source: India Today · Auto-updated",
-      "id": 1017
-    },
-    {
-      "cat": "nat",
-      "badge": "National",
-      "tc": "tgn",
-      "date": "Dec 02, 2026",
-      "title": "Has Delimitation Bill vote sounded the final knell for Mamata Banerjee's TMC?",
-      "sum": "Has Delimitation Bill vote sounded the final knell for Mamata Banerjees TMC",
-      "link": "https://www.indiatoday.in/india-today-insight/story/has-delimitation-bill-vote-sounded-the-final-knell-for-mamata-banerjees-tmc-3052226-2026-12-02?utm_source=rss",
-      "source": "India Today",
-      "exam": "Source: India Today · Auto-updated",
-      "id": 1018
+      "id": 1015
     }
   ]
 }
