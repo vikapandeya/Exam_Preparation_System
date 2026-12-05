@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-04",
-  "updated_time": "03:27 UTC",
-  "count": 16,
+  "updated": "2026-12-05",
+  "updated_time": "11:01 UTC",
+  "count": 22,
   "articles": [
     {
-      "cat": "def",
-      "badge": "Defence",
-      "tc": "tgd",
-      "date": "Dec 04, 2026",
-      "title": "Indian ship captain, crew win ‘exceptional bravery’ awards for Red Sea rescue",
-      "sum": "Captain Brijesh Nambiar and the crew of the Indian Navy ship INS Visakhapatnam have been conferred a Letter of Commendation for their support to the oil tanker when in distress",
-      "link": "https://www.thehindu.com/news/national/indian-ship-captain-crew-win-exceptional-bravery-awards-for-red-sea-rescue/article68392826.ece",
+      "cat": "nat",
+      "badge": "National",
+      "tc": "tgn",
+      "date": "Dec 05, 2026",
+      "title": "Vigilance searches Kerala Financial Corporation headquarters over ₹60.8-crore investment in Anil Ambani firm",
+      "sum": "VACB sources said KFC invested the amount in Reliance Commercial Finance Limited in 2018 following a decision by its Asset Liability Management Committee. The investment was allegedly made without prior approval from KFC board of directors or State govt",
+      "link": "https://www.thehindu.com/news/national/kerala/vigilance-searches-kerala-financial-corporation-headquarters-over-608-crore-investment-in-anil-ambani-firm/article71780453.ece",
       "source": "The Hindu",
       "exam": "Source: The Hindu · Auto-updated",
       "id": 1000
@@ -19,61 +19,145 @@
       "cat": "nat",
       "badge": "National",
       "tc": "tgn",
-      "date": "Dec 04, 2026",
-      "title": "Delimitation Bill Parliament session: Key developments on Day 4",
-      "sum": "The Delimitation Bill cleared the Rajya Sabha with 177 votes in favour and 65 against, paving the way for 33% women’s reservation in Parliament. Follow key developments of the day here.",
-      "link": "https://www.thehindu.com/news/national/delimitation-bill-parliament-session-day-4-key-developments-congress-bjp-ncp-dmk-sp-ysrcp-tdp-aiadmk-brs/article71773448.ece",
+      "date": "Dec 05, 2026",
+      "title": "Passage of women’s reservation Bill historic decision: Rajnath Singh",
+      "sum": "‘Now, whether it is the Legislative Assembly or the Lok Sabha, our mothers, sisters and daughters across India will get 33% reservation,’ Rajnath Singh said",
+      "link": "https://www.thehindu.com/news/national/passage-of-womens-reservation-bill-historic-decision-rajnath-singh/article71780444.ece",
       "source": "The Hindu",
       "exam": "Source: The Hindu · Auto-updated",
       "id": 1001
     },
     {
-      "cat": "def",
-      "badge": "Defence",
-      "tc": "tgd",
-      "date": "Dec 04, 2026",
-      "title": "New political era begins with passage of Delimitation Bills: PM Modi",
-      "sum": "PM thanks parties and MPs “who placed national interest above party interests”; slams the Congress, Samajwadi Party, AAP, accusing them of opposing women’s empowerment",
-      "link": "https://www.thehindu.com/news/national/pm-narendra-modi-on-womens-quota-implementation-delimitation-bills-on-december-3-2026/article71773527.ece",
+      "cat": "nat",
+      "badge": "National",
+      "tc": "tgn",
+      "date": "Dec 05, 2026",
+      "title": "Restraining order on ‘Maatrubhumi’ song challenged in Supreme Court",
+      "sum": "The High Court earlier directed the filmmaker to ensure that the song is not displayed through any platform or medium until the next hearing.",
+      "link": "https://www.thehindu.com/news/national/restraining-order-on-maatrubhumi-song-challenged-in-supreme-court/article71780374.ece",
       "source": "The Hindu",
       "exam": "Source: The Hindu · Auto-updated",
       "id": 1002
     },
     {
-      "cat": "sci",
-      "badge": "Science & Tech",
-      "tc": "tgs",
-      "date": "Dec 04, 2026",
-      "title": "Assam panel recommends shoot-at-sight orders along Bangladesh border to check infiltration",
-      "sum": "The committee, headed by Assam Accord Implementation Minister Atul Bora, says the land and riverine borders with Bangladesh should be sealed with physical and technological barriers like the India-Pakistan border",
-      "link": "https://www.thehindu.com/news/national/assam/assam-panel-recommends-shoot-at-sight-orders-along-bangladesh-border-to-check-infiltration/article71773536.ece",
+      "cat": "nat",
+      "badge": "National",
+      "tc": "tgn",
+      "date": "Dec 05, 2026",
+      "title": "AAP seeks Lok Sabha MP's disqualification for cross-voting in favour of Delimitation Bill",
+      "sum": "The petition states that AAP had issued a three-line whip on November 29, directing all its three Lok Sabha members to remain present in the House during the sittings from November 30 to December 3 and support the party's stand opposing the delimitation-linked bills",
+      "link": "https://www.thehindu.com/news/national/aap-seeks-lok-sabha-mps-disqualification-for-cross-voting-in-favour-of-delimitation-bill/article71780446.ece",
       "source": "The Hindu",
       "exam": "Source: The Hindu · Auto-updated",
       "id": 1003
     },
     {
+      "cat": "int",
+      "badge": "International",
+      "tc": "tgi",
+      "date": "Dec 05, 2026",
+      "title": "Vintage car rally in Hyderabad on December 5, vehicles display at HMDA Grounds until 9 p.m.",
+      "sum": "The rally is being held ahead of Invest Telangana Global Summit. Vintage cars and motorcycles will set off on a rally from the HMDA Grounds at 4 p.m.",
+      "link": "https://www.thehindu.com/news/cities/Hyderabad/vintage-car-rally-in-hyderabad-on-december-5-ahead-of-telangana-global-summit/article71780198.ece",
+      "source": "The Hindu",
+      "exam": "Source: The Hindu · Auto-updated",
+      "id": 1004
+    },
+    {
+      "cat": "env",
+      "badge": "Environment",
+      "tc": "tgev",
+      "date": "Dec 05, 2026",
+      "title": "Man-eating tiger escapes from rescue centre at Vandalur zoo",
+      "sum": "The 12-year-old male tiger was captured by officers of the Forest Department in September following a long-drawn operation in Gudalur in the Nilgiris, where it had allegedly killed two men",
+      "link": "https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece",
+      "source": "The Hindu",
+      "exam": "Source: The Hindu · Auto-updated",
+      "id": 1005
+    },
+    {
       "cat": "nat",
       "badge": "National",
       "tc": "tgn",
-      "date": "Dec 04, 2026",
-      "title": "'Mothers, sisters will take charge': PM Modi hails passage of women's reservation Bills",
-      "sum": "'Mothers, sisters will take charge': PM Modi hails passage of women's reservation Bills",
-      "link": "https://timesofindia.indiatimes.com/india/mothers-sisters-will-take-charge-pm-modi-hails-passage-of-womens-reservation-bills/articleshow/136438459.cms",
+      "date": "Dec 05, 2026",
+      "title": "Sowmiya Anbumani urges T.N. govt. to adopt prohibition policy, increase minimum age for purchasing liquor",
+      "sum": "She also proposed closing 1,000 liquor outlets over three years",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/sowmiya-anbumani-urges-tn-govt-to-adopt-prohibition-policy-increase-minimum-age-for-purchasing-liquor/article71780414.ece",
+      "source": "The Hindu",
+      "exam": "Source: The Hindu · Auto-updated",
+      "id": 1006
+    },
+    {
+      "cat": "eco",
+      "badge": "Economy",
+      "tc": "tge",
+      "date": "Dec 05, 2026",
+      "title": "Delimitation Bill: Rashid, Owaisi traded their principles, says Omar Abdullah",
+      "sum": "Mr. Abdullah said, ‘J&K has already been a victim of delimitation. It only benefited the BJP.’",
+      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/delimitation-bill-rashid-owaisi-traded-their-principles-says-omar-abdullah/article71780362.ece",
+      "source": "The Hindu",
+      "exam": "Source: The Hindu · Auto-updated",
+      "id": 1007
+    },
+    {
+      "cat": "nat",
+      "badge": "National",
+      "tc": "tgn",
+      "date": "Dec 05, 2026",
+      "title": "Misa Bharti, 2 other RJD MPs to be expelled for delimitation Bill cross-voting: Sudhakar Singh",
+      "sum": "Misa Bharti, 2 other RJD MPs to be expelled for delimitation Bill cross-voting: Sudhakar Singh",
+      "link": "https://timesofindia.indiatimes.com/india/misa-bharti-2-other-rjd-mps-to-be-expelled-for-delimitation-bill-cross-voting-sudhakar-singh/articleshow/136477763.cms",
       "source": "Times of India",
       "exam": "Source: Times of India · Auto-updated",
-      "id": 1004
+      "id": 1008
+    },
+    {
+      "cat": "nat",
+      "badge": "National",
+      "tc": "tgn",
+      "date": "Dec 05, 2026",
+      "title": "71 Indian workers stranded in Uzbekistan: NHRC seeks MEA report within a week",
+      "sum": "The NHRC has taken action regarding 71 Indian migrant workers stranded in Uzbekistan for several months. These workers, from Jharkhand, West Bengal, and Tamil Nadu, have not received pay for three months. They are experiencing shortages of food, water, and basic necessities durin...",
+      "link": "https://timesofindia.indiatimes.com/india/71-indian-workers-stranded-in-uzbekistan-nhrc-seeks-mea-report-within-a-week/articleshow/136477443.cms",
+      "source": "Times of India",
+      "exam": "Source: Times of India · Auto-updated",
+      "id": 1009
+    },
+    {
+      "cat": "int",
+      "badge": "International",
+      "tc": "tgi",
+      "date": "Dec 05, 2026",
+      "title": "'PoK belongs to India': Ramdas Athawale responds to Pakistan PM Shehbaz Sharif",
+      "sum": "Union minister Ramdas Athawale has made a passionate appeal for Pakistan to return Pakistan-occupied Kashmir to India, asserting that Jammu and Kashmir is a core part of Indian sovereignty. He dismissed Pakistan's opposing claims and stressed the necessity for improved bilateral ...",
+      "link": "https://timesofindia.indiatimes.com/india/pok-belongs-to-india-ramdas-athawale-responds-to-pakistan-pm-shehbaz-sharif/articleshow/136476840.cms",
+      "source": "Times of India",
+      "exam": "Source: Times of India · Auto-updated",
+      "id": 1010
+    },
+    {
+      "cat": "nat",
+      "badge": "National",
+      "tc": "tgn",
+      "date": "Dec 05, 2026",
+      "title": "Bihar assembly secretariat calls special sitting on December 7 to ratify women's reservation Bill",
+      "sum": "Bihar assembly secretariat calls special sitting on December 7 to ratify women's reservation Bill",
+      "link": "https://timesofindia.indiatimes.com/india/bihar-assembly-secretariat-calls-special-sitting-on-december-7-to-ratify-womens-reservation-bill/articleshow/136475866.cms",
+      "source": "Times of India",
+      "exam": "Source: Times of India · Auto-updated",
+      "id": 1011
     },
     {
       "cat": "nat",
       "badge": "National",
       "tc": "tgn",
       "date": "Dec 04, 2026",
-      "title": "Rajya Sabha okays bigger Lok Sabha by 73% majority",
-      "sum": "Rajya Sabha passed the three bills with more than a two-thirds majority, clearing the way for expanding the Lok Sabha's strength to 850 seats and implementing 33% women's reservation from the 2029 general election. The Constitution Amendment Bill secured 177 votes in favour again...",
-      "link": "https://timesofindia.indiatimes.com/india/rajya-sabha-okays-bigger-lok-sabha-by-73-majority/articleshow/136436469.cms",
-      "source": "Times of India",
-      "exam": "Source: Times of India · Auto-updated",
-      "id": 1005
+      "title": "Starlink says it has cleared security requirements for India launch",
+      "sum": "Starlink says pricing and a launch date will follow final approvals and spectrum allocation.",
+      "link": "https://www.bbc.co.uk/news/articles/cklyewwqz4peo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC India",
+      "exam": "Source: BBC India · Auto-updated",
+      "id": 1012
     },
     {
       "cat": "nat",
@@ -85,7 +169,7 @@
       "link": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
       "source": "BBC India",
       "exam": "Source: BBC India · Auto-updated",
-      "id": 1006
+      "id": 1013
     },
     {
       "cat": "nat",
@@ -97,19 +181,7 @@
       "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
       "source": "BBC India",
       "exam": "Source: BBC India · Auto-updated",
-      "id": 1007
-    },
-    {
-      "cat": "eco",
-      "badge": "Economy",
-      "tc": "tge",
-      "date": "Dec 03, 2026",
-      "title": "One-quarter of players say Tests most important format",
-      "sum": "Only 26% professional cricketers around the world picked Test cricket as the most important format in a new survey by the global players union.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cklyew4z8w31o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC India",
-      "exam": "Source: BBC India · Auto-updated",
-      "id": 1008
+      "id": 1014
     },
     {
       "cat": "nat",
@@ -121,7 +193,7 @@
       "link": "https://www.bbc.co.uk/news/articles/c6vg2vnz3vg5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC India",
       "exam": "Source: BBC India · Auto-updated",
-      "id": 1009
+      "id": 1015
     },
     {
       "cat": "nat",
@@ -133,7 +205,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cx30g71rev23o?at_medium=RSS&at_campaign=rss",
       "source": "BBC India",
       "exam": "Source: BBC India · Auto-updated",
-      "id": 1010
+      "id": 1016
     },
     {
       "cat": "eco",
@@ -145,7 +217,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cmy0xj41kl50o?at_medium=RSS&at_campaign=rss",
       "source": "BBC India",
       "exam": "Source: BBC India · Auto-updated",
-      "id": 1011
+      "id": 1017
     },
     {
       "cat": "nat",
@@ -157,43 +229,43 @@
       "link": "https://www.bbc.co.uk/news/articles/cqd01epyrz1do?at_medium=RSS&at_campaign=rss",
       "source": "BBC India",
       "exam": "Source: BBC India · Auto-updated",
-      "id": 1012
+      "id": 1018
     },
     {
       "cat": "nat",
       "badge": "National",
       "tc": "tgn",
-      "date": "Dec 03, 2026",
-      "title": "Supreme Court could cancel delimitation if gerrymandering proved: Ex-SG Harish Salve",
-      "sum": "Supreme Court could cancel delimitation if gerrymandering proved ExSG Harish Salve",
-      "link": "https://www.indiatoday.in/india/story/delimitation-bills-supreme-court-gerrymandering-harish-salve-3053430-2026-12-03?utm_source=rss",
+      "date": "Dec 05, 2026",
+      "title": "Devil reciting Vedas: YS Sharmila's sharp attack on PM over women's quota bill",
+      "sum": "Devil reciting Vedas YS Sharmilas sharp attack on PM over womens quota bill",
+      "link": "https://www.indiatoday.in/india/story/ys-sharmila-attacks-narendra-modi-womens-reservation-delimitation-andhra-pradesh-congress-president-tirupati-3054506-2026-12-05?utm_source=rss",
       "source": "India Today",
       "exam": "Source: India Today · Auto-updated",
-      "id": 1013
+      "id": 1019
+    },
+    {
+      "cat": "nat",
+      "badge": "National",
+      "tc": "tgn",
+      "date": "Dec 05, 2026",
+      "title": "Rs 9 crore offer at IIT Kharagpur as US quant firm sets placement record: Report",
+      "sum": "Rs crore offer at IIT Kharagpur as US quant firm sets placement record Report",
+      "link": "https://www.indiatoday.in/education-today/news/story/iit-kharagpur-placements-2026-record-rs-9-crore-package-hudson-river-trading-us-firm-3054417-2026-12-05?utm_source=rss",
+      "source": "India Today",
+      "exam": "Source: India Today · Auto-updated",
+      "id": 1020
     },
     {
       "cat": "nat",
       "badge": "National",
       "tc": "tgn",
       "date": "Dec 04, 2026",
-      "title": "Jensen had access to US nuclear secrets under top-level security clearance: Report",
-      "sum": "Jensen had access to US nuclear secrets under toplevel security clearance Report",
-      "link": "https://www.indiatoday.in/world/us-news/story/jensen-huang-us-nuclear-security-clearance-revoked-alice-huang-scrutiny-3053509-2026-12-04?utm_source=rss",
+      "title": "How Kerala's 'lifelong care' for the differently-abled is a novel mission",
+      "sum": "How Keralas lifelong care for the differentlyabled is a novel mission",
+      "link": "https://www.indiatoday.in/india-today-insight/story/how-keralas-lifelong-care-for-the-differently-abled-is-a-novel-mission-3054339-2026-12-04?utm_source=rss",
       "source": "India Today",
       "exam": "Source: India Today · Auto-updated",
-      "id": 1014
-    },
-    {
-      "cat": "spo",
-      "badge": "Sports",
-      "tc": "tgsp",
-      "date": "Dec 03, 2026",
-      "title": "No Bangladesh cricketers in IPL 2027 auction after Mustafizur Rahman controversy",
-      "sum": "No Bangladesh cricketers in IPL auction after Mustafizur Rahman controversy",
-      "link": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-auction-bangladesh-players-omitted-mustafizur-rahman-row-3053348-2026-12-03?utm_source=rss",
-      "source": "India Today",
-      "exam": "Source: India Today · Auto-updated",
-      "id": 1015
+      "id": 1021
     }
   ]
 }
