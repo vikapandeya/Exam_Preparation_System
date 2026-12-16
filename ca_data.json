@@ -1,91 +1,43 @@
 {
-  "updated": "2026-12-15",
-  "updated_time": "21:59 UTC",
-  "count": 18,
+  "updated": "2026-12-16",
+  "updated_time": "13:39 UTC",
+  "count": 9,
   "articles": [
     {
       "cat": "nat",
       "badge": "National",
       "tc": "tgn",
       "date": "Dec 16, 2026",
-      "title": "West Bengal Speaker’s conduct in appointment of Leader of the Opposition ‘very unfortunate’, says Calcutta HC",
-      "sum": "Constitutional authority must follow norms, says judge after Mamata-led TMC faction points out that Bose announced reappointment of rebel group MLA Ritabrata Banerjee to the post on December 4, but passed written order on December 8",
-      "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-speakers-conduct-in-appointment-of-leader-of-the-opposition-very-unfortunate-says-calcutta-hc/article71819897.ece",
+      "title": "Supreme Court to hear Umar Khalid, Sharjeel Imam’s bail pleas on January 11, declines interim relief",
+      "sum": "On January 5, a Bench of Justices Aravind Kumar and P.B. Varale refused bail to Mr. Khalid and Mr. Imam, holding that their roles stood on a “qualitatively different footing” from those of the co-accused who were granted bail",
+      "link": "https://www.thehindu.com/news/national/2020-delhi-riots-sc-says-it-will-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-january-8-2027/article71821921.ece",
       "source": "The Hindu",
       "exam": "Source: The Hindu · Auto-updated",
       "id": 1000
     },
     {
-      "cat": "nat",
-      "badge": "National",
-      "tc": "tgn",
+      "cat": "sci",
+      "badge": "Science & Tech",
+      "tc": "tgs",
       "date": "Dec 16, 2026",
-      "title": "Workers, mining unions highlight lack of safety at the Chinakuri mine",
-      "sum": "The police have pressed charges under section 105 of BNS for culpable homicide not amounting to murder and under 125(a) and 125(b) causing hurt and grievous hurt through a rash or negligent act against seven persons of IMPPL in the FIR registered at Kulti Police station on Decemb...",
-      "link": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-workers-union-claims-it-warned-of-grave-danger-days-before-accident/article71817854.ece",
+      "title": "A.P. Forest Department plans wireless overhaul of Nagarjunasagar Srisailam Tiger Reserve",
+      "sum": "Only 89 of the 184 surveyed locations have working wireless sets; in 27 locations, the sets do not function properly and 15 existing locations need a set, while new installations are required at 53 proposed locations",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-plans-wireless-overhaul-in-nagarjunasagar-srisailam-tiger-reserve/article71821498.ece",
       "source": "The Hindu",
       "exam": "Source: The Hindu · Auto-updated",
       "id": 1001
     },
     {
-      "cat": "nat",
-      "badge": "National",
-      "tc": "tgn",
+      "cat": "int",
+      "badge": "International",
+      "tc": "tgi",
       "date": "Dec 16, 2026",
-      "title": "Let children follow their interests, Minister tells parents",
-      "sum": "Let children follow their interests, Minister tells parents",
-      "link": "https://www.thehindu.com/news/national/kerala/let-children-follow-their-interests-minister-tells-parents/article71818865.ece",
+      "title": "U.S. fails to secure full consensus on G20 Doral Declaration, breaks with tradition: Amitabh Kant",
+      "sum": "The former G20 Sherpa contrasts the outcome with the 2023 New Delhi Declaration, which he said secured the endorsement of all members despite geopolitical tensions",
+      "link": "https://www.thehindu.com/news/national/us-fails-to-secure-full-consensus-on-g20-doral-declaration-breaks-with-tradition-amitabh-kant/article71822740.ece",
       "source": "The Hindu",
       "exam": "Source: The Hindu · Auto-updated",
       "id": 1002
-    },
-    {
-      "cat": "nat",
-      "badge": "National",
-      "tc": "tgn",
-      "date": "Dec 16, 2026",
-      "title": "Chhattisgarh government blames Congress over vandalism inside Assembly",
-      "sum": "Chief Minister Vishnu Deo Sai had ordered a probe into the incident and nobody will be spared, he said",
-      "link": "https://www.thehindu.com/news/national/chhattisgarh/chhattisgarh-government-blames-congress-over-vandalism-inside-assembly/article71819739.ece",
-      "source": "The Hindu",
-      "exam": "Source: The Hindu · Auto-updated",
-      "id": 1003
-    },
-    {
-      "cat": "nat",
-      "badge": "National",
-      "tc": "tgn",
-      "date": "Dec 16, 2026",
-      "title": "6-month ban on Vinesh Phogat to remain suspended till Jan 20: Delhi High Court",
-      "sum": "Justice Amit Mahajan observed that the court's October 29 order was very clear that if the two show-cause notices to the athlete are decided after two weeks, the decision would be kept in abeyance till January 20",
-      "link": "https://www.thehindu.com/news/national/six-month-wfi-ban-on-vinesh-phogat-suspended-says-delhi-high-court/article71816994.ece",
-      "source": "The Hindu",
-      "exam": "Source: The Hindu · Auto-updated",
-      "id": 1004
-    },
-    {
-      "cat": "nat",
-      "badge": "National",
-      "tc": "tgn",
-      "date": "Dec 16, 2026",
-      "title": "Irrigation Minister wants Devadula works to be speeded up",
-      "sum": "Uttam Kumar Reddy for special focus on land acquisition in Warangal and Jangaon to create IP of another 1.58 lakh acres",
-      "link": "https://www.thehindu.com/news/national/telangana/irrigation-minister-wants-devadula-works-to-be-speeded-up/article71818619.ece",
-      "source": "The Hindu",
-      "exam": "Source: The Hindu · Auto-updated",
-      "id": 1005
-    },
-    {
-      "cat": "nat",
-      "badge": "National",
-      "tc": "tgn",
-      "date": "Dec 16, 2026",
-      "title": "Bihar POCSO court convicts five accused in Jamui assault case of minor",
-      "sum": "All five accused were found guilty under various sections of the BNS and the POCSO Act",
-      "link": "https://www.thehindu.com/news/national/bihar/bihar-pocso-court-convicts-five-accused-in-jamui-assault-case-of-minor/article71819018.ece",
-      "source": "The Hindu",
-      "exam": "Source: The Hindu · Auto-updated",
-      "id": 1006
     },
     {
       "cat": "spo",
@@ -97,67 +49,19 @@
       "link": "https://www.thehindu.com/news/national/tamil-nadu/121-senior-registration-department-officers-face-disciplinary-proceedings-76-still-in-service/article71817707.ece",
       "source": "The Hindu",
       "exam": "Source: The Hindu · Auto-updated",
-      "id": 1007
-    },
-    {
-      "cat": "nat",
-      "badge": "National",
-      "tc": "tgn",
-      "date": "Dec 16, 2026",
-      "title": "Will hear delimitation plea, but we’re not Parliament 3rd arm: Supreme Court",
-      "sum": "Will hear delimitation plea, but we’re not Parliament 3rd arm: Supreme Court",
-      "link": "https://timesofindia.indiatimes.com/india/will-hear-delimitation-plea-but-were-not-parliament-3rd-arm-supreme-court/articleshow/136771578.cms",
-      "source": "Times of India",
-      "exam": "Source: Times of India · Auto-updated",
-      "id": 1008
-    },
-    {
-      "cat": "int",
-      "badge": "International",
-      "tc": "tgi",
-      "date": "Dec 16, 2026",
-      "title": "Seafears safety, nuclear power & more: PM Modi’s big push for global cooperation at G20 Summit",
-      "sum": "Seafears safety, nuclear power & more: PM Modi’s big push for global cooperation at G20 Summit",
-      "link": "https://timesofindia.indiatimes.com/india/seafears-safety-nuclear-power-more-pm-modis-big-push-for-global-cooperation-at-g20-summit/articleshow/136771036.cms",
-      "source": "Times of India",
-      "exam": "Source: Times of India · Auto-updated",
-      "id": 1009
-    },
-    {
-      "cat": "nat",
-      "badge": "National",
-      "tc": "tgn",
-      "date": "Dec 16, 2026",
-      "title": "Only 10 state human rights bodies functioned as full three-member commissions in 2025-26; no woman chief in five years, says study",
-      "sum": "Only 10 state human rights bodies functioned as full three-member commissions in 2025-26; no woman chief in five years, says study",
-      "link": "https://timesofindia.indiatimes.com/india/only-10-state-human-rights-bodies-functioned-as-full-three-member-commissions-in-2025-26-no-woman-chief-in-five-years-says-study/articleshow/136770636.cms",
-      "source": "Times of India",
-      "exam": "Source: Times of India · Auto-updated",
-      "id": 1010
-    },
-    {
-      "cat": "int",
-      "badge": "International",
-      "tc": "tgi",
-      "date": "Dec 15, 2026",
-      "title": "'A concrete action plan': PM Modi, Albanese and Carney agree to deepen AI and semiconductor ties at Miami summit",
-      "sum": "India, Australia and Canada agreed on an action plan covering AI, semiconductor design and innovation cooperation. Modi, Albanese and Carney met in Miami during the G20 summit to advance the partnership. The leaders backed trusted AI, knowledge-sharing and joint efforts on humani...",
-      "link": "https://timesofindia.indiatimes.com/india/a-concrete-action-plan-pm-modi-albanese-and-carney-agree-to-deepen-ai-and-semiconductor-ties-at-miami-summit/articleshow/136768104.cms",
-      "source": "Times of India",
-      "exam": "Source: Times of India · Auto-updated",
-      "id": 1011
+      "id": 1003
     },
     {
       "cat": "eco",
       "badge": "Economy",
       "tc": "tge",
-      "date": "Dec 15, 2026",
-      "title": "US signs trade deals with Vietnam and India at G20",
-      "sum": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-      "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC India",
-      "exam": "Source: BBC India · Auto-updated",
-      "id": 1012
+      "date": "Dec 16, 2026",
+      "title": "Watch: PM Modi receives musical welcome in Brussels with 'Swagatam Shubh Swagatam'",
+      "sum": "Modi arrived in Brussels for the tour's final stop and received a musical welcome there. Belgian Foreign Minister Maxime Prévot welcomed Modi, who was scheduled to meet European Union leaders. His visit centred on a trade pact intended to expand market access and India-EU coopera...",
+      "link": "https://timesofindia.indiatimes.com/india/watch-pm-modi-receives-musical-welcome-in-brussels-with-swagatam-shubh-swagatam/articleshow/136785033.cms",
+      "source": "Times of India",
+      "exam": "Source: Times of India · Auto-updated",
+      "id": 1004
     },
     {
       "cat": "nat",
@@ -169,7 +73,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC India",
       "exam": "Source: BBC India · Auto-updated",
-      "id": 1013
+      "id": 1005
     },
     {
       "cat": "int",
@@ -181,7 +85,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
       "source": "BBC India",
       "exam": "Source: BBC India · Auto-updated",
-      "id": 1014
+      "id": 1006
     },
     {
       "cat": "eco",
@@ -193,31 +97,19 @@
       "link": "https://www.bbc.co.uk/news/articles/cmqx5l2q3r3do?at_medium=RSS&at_campaign=rss",
       "source": "BBC India",
       "exam": "Source: BBC India · Auto-updated",
-      "id": 1015
-    },
-    {
-      "cat": "int",
-      "badge": "International",
-      "tc": "tgi",
-      "date": "Dec 15, 2026",
-      "title": "Make AI safe for children, ensure data security: PM Modi to G20 leaders",
-      "sum": "Make AI safe for children ensure data security PM Modi to G leaders",
-      "link": "https://www.indiatoday.in/india/story/pm-modi-g20-child-safe-ai-energy-security-critical-minerals-3062102-2026-12-15?utm_source=rss",
-      "source": "India Today",
-      "exam": "Source: India Today · Auto-updated",
-      "id": 1016
+      "id": 1007
     },
     {
       "cat": "nat",
       "badge": "National",
       "tc": "tgn",
-      "date": "Dec 15, 2026",
-      "title": "Congress MP, BJP ally protest against Lanka President as Republic Day chief guest",
-      "sum": "Congress MP BJP ally protest against Lanka President as Republic Day chief guest",
-      "link": "https://www.indiatoday.in/india/story/sri-lanka-president-anura-kumara-dissanayake-2027-republic-day-chief-guest-tamil-nadu-congress-mdmk-pmk-itspc-3061892-2026-12-15?utm_source=rss",
+      "date": "Dec 16, 2026",
+      "title": "Why high court stayed Ladakh law governing inheritance of Buddhist women",
+      "sum": "Why high court stayed Ladakh law governing inheritance of Buddhist women",
+      "link": "https://www.indiatoday.in/india-today-insight/story/why-high-court-stayed-ladakh-law-governing-inheritance-of-buddhist-women-3062570-2026-12-16?utm_source=rss",
       "source": "India Today",
       "exam": "Source: India Today · Auto-updated",
-      "id": 1017
+      "id": 1008
     }
   ]
 }
